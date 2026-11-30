@@ -1,18 +1,46 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/targo",
+      "destination": "/Targo",
+      "permanent": false
+    },
+    {
+      "source": "/targo/:path*",
+      "destination": "/Targo/:path*",
+      "permanent": false
+    }
+  ],
   "rewrites": [
-    { "source": "/Targo", "destination": "https://targo-website-lac.vercel.app/Targo" },
-    { "source": "/Targo/:path*", "destination": "https://targo-website-lac.vercel.app/Targo/:path*" }
+    {
+      "source": "/Targo",
+      "destination": "https://targo-website-lac.vercel.app/Targo"
+    },
+    {
+      "source": "/Targo/:path*",
+      "destination": "https://targo-website-lac.vercel.app/Targo/:path*"
+    }
   ],
   "headers": [
     {
       "source": "/Targo",
-      "headers": [{ "key": "x-vercel-enable-rewrite-caching", "value": "0" }]
+      "headers": [
+        {
+          "key": "x-vercel-enable-rewrite-caching",
+          "value": "0"
+        }
+      ]
     },
     {
       "source": "/Targo/:path*",
-      "headers": [{ "key": "x-vercel-enable-rewrite-caching", "value": "0" }]
+      "headers": [
+        {
+          "key": "x-vercel-enable-rewrite-caching",
+          "value": "0"
+        }
+      ]
     }
   ]
 }
