@@ -5,12 +5,12 @@
     {
       "source": "/targo",
       "destination": "/Targo",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/targo/:path*",
       "destination": "/Targo/:path*",
-      "permanent": false
+      "permanent": true
     }
   ],
   "rewrites": [
